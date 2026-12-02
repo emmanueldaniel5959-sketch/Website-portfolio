@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Creative Designer — Daniel Emmanuel</title>
+<meta name="description" content="Strategic visual designs for coaches and business brands.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--soft:#F1F0EE;--ink:#252329;--mut:#6b6670;--card:#fff;--bur:#8E1F42;--dbur:#611430;--gold:#E8B949;--line:rgba(37,35,41,.12);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17141a;--soft:#201c24;--ink:#f3eee8;--mut:#a9a2ad;--card:#26212b;--line:rgba(243,238,232,.14)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;margin:0 0 .5em}
+h1{font-size:clamp(2.3rem,6vw,4.4rem)}h2{font-size:clamp(1.7rem,3.8vw,2.7rem)}h3{font-size:1.25rem}
+img{max-width:100%;display:block}a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}section{padding:84px 0}
+.eye{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--bur);font-weight:700;margin-bottom:14px}
+@media(prefers-color-scheme:dark){.eye{color:var(--gold)}}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.82rem;letter-spacing:.08em;text-decoration:none;border:2px solid var(--bur);background:var(--bur);color:#fff;cursor:pointer;font-family:inherit;transition:.25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(100,23,45,.25)}
+.btn.o{background:transparent;color:var(--bur)}.btn.g{background:var(--gold);border-color:var(--gold);color:var(--dbur)}
+@media(prefers-color-scheme:dark){.btn.o{color:var(--ink);border-color:var(--ink)}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:Fraunces,serif;font-weight:700;letter-spacing:.06em;text-decoration:none;font-size:.95rem}.logo b{color:var(--gold)}
+.links{display:flex;gap:24px;align-items:center}.links a{text-decoration:none;font-size:.88rem;font-weight:500}.links .btn{padding:10px 18px;color:#fff}
+#burger{display:none;background:none;border:0;font-size:1.6rem;color:var(--ink);cursor:pointer}
+@media(max-width:860px){#burger{display:block}.links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg);padding:20px;border-bottom:1px solid var(--line)}.links.on{display:flex}}
+.hero{background:radial-gradient(900px 500px at 85% 10%,rgba(232,185,73,.18),transparent),var(--bg);padding:70px 0 60px}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}}
+.hero p{font-size:1.1rem;color:var(--mut);max-width:520px}.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stack{position:relative;height:440px}.stack .c{position:absolute;width:55%;aspect-ratio:4/5;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(61,11,27,.25);background:var(--bur);display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:Fraunces,serif;font-size:1.1rem;text-align:center;padding:14px}
+.stack .c img{width:100%;height:100%;object-fit:cover}
+.c:nth-child(1){left:0;top:20px;transform:rotate(-5deg)}.c:nth-child(2){right:0;top:0;transform:rotate(4deg);background:var(--dbur)}.c:nth-child(3){left:22%;bottom:0;transform:rotate(-1deg);background:var(--gold);color:var(--dbur)}
+.strip{background:var(--dbur);color:#fff;padding:26px 0}.strip .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:Fraunces,serif;font-size:1.05rem}
+.strip span:before{content:"✦ ";color:var(--gold)}
+.about .w{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}@media(max-width:860px){.about .w{grid-template-columns:1fr}}
+.por{aspect-ratio:4/5;border-radius:18px;background:var(--soft);overflow:hidden;border:1px solid var(--line);position:relative}
+.por:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--gold);border-radius:18px;z-index:-1}.por img{width:100%;height:100%;object-fit:cover}
+.por{margin:0 14px 14px 0}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0}.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px;border-radius:999px;font:500 .84rem Manrope;cursor:pointer}.chip.on{background:var(--bur);color:#fff;border-color:var(--bur)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:.3s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.1)}
+.card img{aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--soft)}.card div{padding:14px 16px}.card small{color:var(--mut)}
+.empty{padding:40px;border:1px dashed var(--line);border-radius:16px;text-align:center;color:var(--mut)}
+.svc{background:var(--soft)}.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:8px}.sc .ic{width:44px;height:44px;border-radius:12px;background:var(--bur);color:var(--gold);display:grid;place-items:center;font-size:1.2rem}
+.sc p{color:var(--mut);margin:0;flex:1}.sc a{color:var(--bur);font-weight:700;font-size:.82rem;letter-spacing:.08em;text-decoration:none}@media(prefers-color-scheme:dark){.sc a{color:var(--gold)}}
+.why{background:var(--dbur);color:#fff}.why .eye{color:var(--gold)}.wg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;margin-top:30px}
+.wg div{border-top:2px solid var(--gold);padding-top:14px}.wg p{color:#d9cbd0;font-size:.93rem;margin:0}
+.tg{columns:3 280px;gap:20px}.tc{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:20px}
+.tc q{display:block;font-family:Fraunces,serif;font-size:1.05rem;margin-bottom:12px;quotes:none}.tc img{border-radius:10px;cursor:zoom-in;margin-bottom:10px}.tc small{color:var(--mut)}
+.res{background:var(--soft)}.rg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}.rc{background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line)}.rc img{aspect-ratio:16/10;object-fit:cover;width:100%}.rc div{padding:20px}.rc b{color:var(--bur)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:34px;position:relative}.steps:before{content:"";position:absolute;top:22px;left:5%;right:5%;height:2px;background:var(--gold)}
+.st{position:relative}.st i{font-style:normal;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--bur);color:var(--gold);font-weight:700;margin-bottom:14px;position:relative}.st p{color:var(--mut);font-size:.93rem;margin:0}
+@media(max-width:860px){.steps{grid-template-columns:1fr}.steps:before{top:0;bottom:0;left:22px;right:auto;width:2px;height:auto}.st{padding-left:64px}.st i{position:absolute;left:0;top:0}}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between}summary:after{content:"+";color:var(--bur);font-size:1.3rem}details[open] summary:after{content:"–"}details p{color:var(--mut);margin:10px 0 0}
+.cta{background:linear-gradient(135deg,var(--bur),var(--dbur));color:#fff;text-align:center;position:relative;overflow:hidden}.cta:before{content:"";position:absolute;width:320px;height:320px;border:3px solid var(--gold);border-radius:50%;right:-110px;top:-110px;opacity:.5}.cta p{max-width:560px;margin:0 auto 26px;color:#e8d8dd}
+footer{background:#4a1226;color:#cdbfc4;padding:50px 0 30px;font-size:.92rem}footer .w{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}@media(max-width:760px){footer .w{grid-template-columns:1fr}}
+footer a{display:block;text-decoration:none;margin-bottom:6px}footer h3{color:#fff;font-size:1rem}.copy{text-align:center;margin-top:30px;opacity:.7}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab a,.fab button{width:54px;height:54px;border-radius:50%;border:0;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.3);cursor:pointer;text-decoration:none;font-size:1.4rem}
+.fab .wa{background:#25D366;color:#fff}.fab .up{background:var(--gold);color:var(--dbur);width:42px;height:42px;font-size:1.1rem}
+.modal{position:fixed;inset:0;background:rgba(15,5,9,.88);z-index:50;overflow:auto;display:none;padding:30px 16px}.modal.on{display:block}
+.mb{max-width:960px;margin:0 auto;background:var(--bg);border-radius:18px;padding:26px;position:relative}.x{position:absolute;right:14px;top:10px;background:none;border:0;font-size:2rem;color:var(--ink);cursor:pointer}
+.pg{display:grid;grid-template-columns:1.2fr 1fr;gap:26px}@media(max-width:760px){.pg{grid-template-columns:1fr}}.pg img{border-radius:12px;margin-bottom:12px;width:100%}.pn{display:flex;justify-content:space-between;margin-top:16px}
+.pg h4{margin:16px 0 4px;color:var(--bur);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}@media(prefers-color-scheme:dark){.pg h4{color:var(--gold)}}
+.adm{max-width:900px}.adm input,.adm textarea,.adm select{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;margin:3px 0 10px}
+.adm label{font-size:.78rem;font-weight:700;color:var(--mut)}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.row{display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin-bottom:8px;background:var(--card)}.row span{flex:1}
+.sm{padding:6px 12px;font-size:.72rem}.thumbs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.thumbs img{width:56px;height:70px;object-fit:cover;border-radius:6px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.rv{opacity:0;transform:translateY(20px);transition:.7s}.rv.in{opacity:1;transform:none}
+</style></head><body>
+<nav><div class="w"><a class="logo" href="#home">THE CREATIVE <b>DESIGNER</b></a><button id="burger" aria-label="Menu">☰</button>
+<div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#work">My Work</a><a href="#services">Services</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a><a class="btn wal" data-m="Hello Daniel, I’d like to work with you.">LET’S WORK TOGETHER</a></div></div></nav>
+
+<header class="hero" id="home"><div class="w"><div>
+<div class="eye">Daniel Emmanuel · Creative Designer</div>
+<h1>Designs That Make Your Brand Impossible to Ignore.</h1>
+<p>I help coaches and business brands command attention, communicate their value and promote their offers through strategic visual designs.</p>
+<div class="ctas"><a class="btn" href="#work">VIEW MY WORK</a><a class="btn o wal" data-m="Hello Daniel, I’d like to work with you.">WORK WITH ME</a></div></div>
+<div class="stack" id="hero"></div></div></header>
+
+<div class="strip"><div class="w"><span>3+ Years of Creative Experience</span><span>Coaches &amp; Business Brands</span><span>Strategic Visual Communication</span><span>Promotional &amp; Marketing Designs</span></div></div>
+
+<section class="about" id="about"><div class="w rv"><div class="por" id="por"></div><div>
+<div class="eye">About</div><h2>Behind The Designs Is A Creative Mind That Understands Your Brand.</h2>
+<p>I’m Daniel Emmanuel, a Creative Designer passionate about helping coaches and business brands communicate their value through compelling visual designs.</p>
+<p>Over the years, I’ve worked with different clients, helping them transform ideas, offers and business messages into professional visual presentations that attract attention and communicate effectively.</p>
+<p>My approach goes beyond aesthetics. I pay attention to the message, the audience, the objective and how the design should communicate the value of what is being offered.</p>
+<p>Whether you’re promoting a webinar, launching a course, advertising a business offer or building your brand presence, I approach every project with creativity, clarity and purpose.</p>
+<a class="btn wal" data-m="Hello Daniel, I’d love to create something impactful together.">LET’S CREATE SOMETHING IMPACTFUL</a></div></div></section>
+
+<section id="work" class="rv" style="background:var(--soft)"><div class="w"><div class="eye">Portfolio</div>
+<h2>Selected Works. Strategic Visuals. Real Creative Execution.</h2>
+<p style="color:var(--mut)">Explore some of the visual projects I’ve created for coaches, businesses and brands.</p>
+<div class="filters" id="filters"></div><div class="grid" id="grid"></div></div></section>
+
+<section class="svc" id="services"><div class="w rv"><div class="eye">Services</div><h2>Creative Solutions For Brands That Want To Stand Out.</h2><div class="sg" id="sg" style="margin-top:28px"></div></div></section>
+
+<section class="why"><div class="w rv"><div class="eye">Why Work With Me</div><h2>More Than Beautiful Designs. Visuals With Purpose.</h2>
+<div class="wg"><div><h3>Strategic Thinking</h3><p>I consider the message, audience and objective behind every design.</p></div><div><h3>Attention To Detail</h3><p>I pay attention to visual hierarchy, typography, colour combinations and the overall presentation.</p></div><div><h3>Audience-Focused Designs</h3><p>I create visuals that communicate effectively with the people a brand wants to reach.</p></div><div><h3>Professional Execution</h3><p>I approach projects with creativity, organization and attention to the client’s objectives.</p></div><div><h3>Understanding Business Goals</h3><p>Designs often serve a bigger purpose: promoting an offer, communicating value, generating interest or strengthening brand perception.</p></div></div></div></section>
+
+<section id="testimonials" hidden><div class="w rv"><div class="eye">Testimonials</div><h2>What Clients Say About Working With Me.</h2>
+<p style="color:var(--mut)">Good design is important. Knowing that the work delivers value to the people it is created for makes it even more meaningful.</p><div class="tg" id="tg" style="margin-top:26px"></div></div></section>
+
+<section class="res" id="results" hidden><div class="w rv"><div class="eye">Results</div><h2>Creative Work That Goes Beyond The Visuals.</h2><div class="rg" id="rg"></div></div></section>
+
+<section><div class="w rv"><div class="eye">Process</div><h2>From Your Idea To A Visual That Communicates.</h2>
+<div class="steps"><div class="st"><i>01</i><h3>Discovery</h3><p>We discuss your brand, project, audience, objectives and design requirements.</p></div><div class="st"><i>02</i><h3>Creative Direction</h3><p>I understand the message and develop an appropriate visual direction for the project.</p></div><div class="st"><i>03</i><h3>Design &amp; Refinement</h3><p>I create the design and make refinements based on the agreed project requirements.</p></div><div class="st"><i>04</i><h3>Final Delivery</h3><p>The completed design is delivered in the agreed format.</p></div></div></div></section>
+
+<section style="background:var(--soft)"><div class="w rv" style="max-width:780px"><div class="eye">FAQ</div><h2>Questions Before We Start</h2><div id="faq"></div></div></section>
+
+<section class="cta" id="contact"><div class="w rv"><h2>Have Something Worth Showing The World?</h2><p>Let’s create visuals that communicate your value, capture attention and help your brand make a stronger impression.</p><a class="btn g wal" data-m="Hello Daniel, I have a project I’d like to work on with you.">LET’S WORK ON YOUR PROJECT</a></div></section>
+
+<footer><div class="w"><div><h3>THE CREATIVE DESIGNER</h3><p><b style="color:#fff">Daniel Emmanuel</b><br>Helping coaches and business brands communicate their value through strategic visual designs.</p></div>
+<div><h3>Explore</h3><a href="#about">About</a><a href="#work">My Work</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+<div><h3>Connect</h3><div id="soc"></div></div></div><div class="w copy">© <span id="yr"></span> Daniel Emmanuel · The Creative Designer</div></footer>
+
+<div class="fab"><button class="up" id="up" aria-label="Back to top">↑</button><a class="wa wal" aria-label="Chat on WhatsApp" data-m="Hello Daniel, I found your portfolio and I’d like to talk.">✆</a><button class="btn g" id="admbtn" hidden style="width:auto;height:auto;border-radius:999px;padding:10px 16px;font-size:.75rem">ADMIN</button></div>
+
+<div class="modal" id="pm"><div class="mb" id="pmb"></div></div>
+<div class="modal" id="am"><div class="mb adm" id="amb"></div></div>
+<div class="modal" id="lb" style="text-align:center"><img id="lbi" style="max-width:100%;margin:auto;border-radius:8px"></div>
+
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const blob=id=>'/_blob/'+id,uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const DS=[["Promotional Flyer Design","For coaches, business owners and brands promoting offers, products, services, events and announcements.","✦"],["Webinar & Event Flyer Design","For coaches, trainers, consultants and event organizers who need professional promotional designs for webinars, masterclasses, workshops and events.","◈"],["Course & Digital Product Promotion","For course creators and digital entrepreneurs who need attention-grabbing visuals to promote their courses, digital products and launches.","❖"],["Business & Corporate Designs","For businesses and organizations that need professional designs to communicate their services, promote their brand and connect with their audience.","▣"],["Social Media Carousel Design","For brands and coaches who want to communicate ideas, educate their audience and present information through engaging carousel designs.","▤"],["Other Creative Visual Designs","Have a different visual need? Let’s talk about what your brand requires.","✧"]].map((s,i)=>({id:'d'+i,title:s[0],desc:s[1],icon:s[2],order:i}));
+const DF=[["What type of clients do you work with?","I work with coaches, trainers, consultants, course creators, personal brands, and small and established business owners."],["What types of designs do you create?","Promotional flyers, webinar and event flyers, course and product promotions, business designs, and social media carousels."],["How do I get started with a project?","Send me a message on WhatsApp with a short description of what you need, and we’ll take it from there."],["What information do you need before starting a design?","Typically your brand details, the message or offer, your target audience, the objective, and any required content or brand assets."],["How long does a typical project take?","It depends on the scope of the project. Let’s discuss your requirements and agree on a timeline together."],["Do you work with both new and established businesses?","Yes. I work with brands at different stages, from new businesses to established ones."],["Can I request revisions?","Refinements are part of the process and are agreed on based on the project requirements."],["How do I get a quote for my project?","Reach out on WhatsApp with your project details and we’ll discuss the scope and pricing together."],["How can I contact you?","The quickest way is WhatsApp. You can also reach me by email or on Instagram."]].map((f,i)=>({id:'f'+i,q:f[0],a:f[1],order:i}));
+const DC=["Coach & Personal Brand Designs","Webinar & Event Flyers","Course & Digital Product Promotions","Business & Corporate Designs","Marketing & Promotional Designs","Carousel Designs","Other Creative Projects"];
+let db=null,assets=null,admin=false,cat='all',cur=null,tab='projects';
+const D={set:{whatsapp:'234XXXXXXXXXX'},cats:[],projects:[],tests:[],services:[],faqs:[]};
+const by=(a,b)=>(a.order??0)-(b.order??0);
+const wa=m=>'https://wa.me/'+String(D.set.whatsapp||'234XXXXXXXXXX').replace(/\D/g,'')+'?text='+encodeURIComponent(m);
+const safe=u=>/^https:\/\//.test(u||'')?u:'';
+function bindWA(){document.querySelectorAll('.wal').forEach(a=>{a.href=wa(a.dataset.m);a.target='_blank';a.rel='noopener'})}
+const pub=()=>D.projects.filter(p=>p.published!==false).sort(by);
+function render(){
+ const P=pub(),feat=P.filter(p=>p.featured&&p.images?.[0]).slice(0,3);
+ $('#hero').innerHTML=[0,1,2].map(i=>feat[i]?`<div class="c"><img src="${blob(feat[i].images[0])}" alt="${esc(feat[i].title)}"></div>`:`<div class="c">${['Attention','Clarity','Action'][i]}</div>`).join('');
+ $('#por').innerHTML=D.set.portrait?`<img src="${blob(D.set.portrait)}" alt="Daniel Emmanuel">`:'';
+ const cs=[...D.cats].sort(by);
+ $('#filters').innerHTML=[['all','View All'],...cs.map(c=>[c.id,c.name])].map(([k,n])=>`<button class="chip ${cat===k?'on':''}" data-c="${k}">${esc(n)}</button>`).join('');
+ const L=P.filter(p=>cat==='all'||p.cat===cat);
+ $('#grid').innerHTML=L.length?L.map(p=>`<article class="card" data-p="${p.id}"><img loading="lazy" src="${blob(p.images?.[0]||'')}" alt="${esc(p.title)}"><div><b>${esc(p.title)}</b><br><small>${esc(cs.find(c=>c.id===p.cat)?.name||'')}</small>${p.short?`<br><small>${esc(p.short)}</small>`:''}</div></article>`).join(''):'<div class="empty" style="grid-column:1/-1">New projects are coming soon.</div>';
+ const sv=(D.services.length?D.services:DS).sort(by);
+ $('#sg').innerHTML=sv.map(s=>`<div class="sc"><div class="ic">${esc(s.icon||'✦')}</div><h3>${esc(s.title)}</h3><p>${esc(s.desc)}</p><a class="wal" data-m="Hello Daniel, I’d like to discuss a ${esc(s.title)} project.">DISCUSS THIS PROJECT →</a></div>`).join('');
+ const T=D.tests.sort(by);$('#testimonials').hidden=!T.length;
+ $('#tg').innerHTML=T.map(t=>`<div class="tc">${t.shot?`<img loading="lazy" data-z="${blob(t.shot)}" src="${blob(t.shot)}" alt="Client feedback screenshot">`:''}${t.text?`<q>“${esc(t.text)}”</q>`:''}<small><b>${esc(t.name)}</b>${t.brand?' · '+esc(t.brand):''}</small></div>`).join('');
+ const R=P.filter(p=>p.highlight);$('#results').hidden=!R.length;
+ $('#rg').innerHTML=R.map(p=>`<div class="rc">${p.images?.[0]?`<img loading="lazy" src="${blob(p.images[0])}" alt="">`:''}<div><h3>${esc(p.title)}</h3>${p.desc?`<p>${esc(p.desc)}</p>`:''}${p.contribution?`<p><b>My contribution:</b> ${esc(p.contribution)}</p>`:''}${p.outcome?`<p><b>Outcome:</b> ${esc(p.outcome)}</p>`:''}</div></div>`).join('');
+ $('#faq').innerHTML=(D.faqs.length?D.faqs:DF).sort(by).map(f=>`<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('');
+ const s=D.set,ln=(u,n)=>safe(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`:'';
+ $('#soc').innerHTML=`<a class="wal" data-m="Hello Daniel, I’d like to talk.">WhatsApp</a>`+ln(s.instagram||'https://instagram.com/thecreativedesigner_','Instagram')+ln(s.linkedin,'LinkedIn')+(s.email?`<a href="mailto:${esc(s.email)}">${esc(s.email)}</a>`:'');
+ bindWA();watchRV();
+}
+function openP(id){const P=pub().filter(p=>cat==='all'||p.cat===cat),i=P.findIndex(p=>p.id===id);if(i<0)return;const p=P[i];
+ const f=(h,v)=>v?`<h4>${h}</h4><p>${esc(v)}</p>`:'';
+ $('#pmb').innerHTML=`<button class="x" data-x="pm">×</button><div class="pg"><div>${(p.images||[]).map(m=>`<img loading="lazy" src="${blob(m)}" alt="${esc(p.title)}">`).join('')}</div><div><h2>${esc(p.title)}</h2><small>${esc(D.cats.find(c=>c.id===p.cat)?.name||'')}${p.client?' · '+esc(p.client):''}</small>${f('About',p.desc)}${f('Objective',p.objective)}${f('Creative approach',p.approach)}${f('Outcome',p.outcome)}<p style="margin-top:20px"><a class="btn wal" data-m="Hello Daniel, I saw your ${esc(p.title)} project and I’d like something similar.">I WANT SOMETHING LIKE THIS</a></p></div></div><div class="pn"><button class="btn o sm" data-n="${P[(i+P.length-1)%P.length].id}">← PREVIOUS</button><button class="btn o sm" data-n="${P[(i+1)%P.length].id}">NEXT →</button></div>`;
+ $('#pm').classList.add('on');bindWA();}
+let io;function watchRV(){io??=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.08});document.querySelectorAll('.rv:not(.seen)').forEach(e=>{e.classList.add('seen');io.observe(e)})}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-c],[data-p],[data-x],[data-n],[data-z]');if(t){const d=t.dataset;
+ if(d.c){cat=d.c;render()}else if(d.p||d.n)openP(d.p||d.n);else if(d.x)$('#'+d.x).classList.remove('on');else if(d.z){$('#lbi').src=d.z;$('#lb').classList.add('on')}}
+ if(e.target.classList.contains('modal'))e.target.classList.remove('on');
+ if(e.target.closest('#links a'))$('#links').classList.remove('on')});
+$('#burger').onclick=()=>$('#links').classList.toggle('on');$('#up').onclick=()=>scrollTo({top:0,behavior:'smooth'});$('#yr').textContent=new Date().getFullYear();
+document.addEventListener('keydown',e=>e.key==='Escape'&&document.querySelectorAll('.modal.on').forEach(m=>m.classList.remove('on')));
+
+/* ---------- ADMIN ---------- */
+const F={
+ projects:{col:'projects',list:()=>D.projects,label:p=>p.title+(p.published===false?' (hidden)':''),f:[['title','Title'],['cat','Category','cat'],['short','Short description'],['desc','Description','t'],['client','Client / brand (optional)'],['objective','Objective (optional)','t'],['approach','Creative approach (optional)','t'],['outcome','Outcome / result (optional)','t'],['contribution','My contribution (for Results section)','t'],['images','Images (JPG, PNG, WebP)','imgs'],['order','Order (lower = first)','n'],['featured','Show in hero','b'],['highlight','Show in Results section','b'],['published','Published','b']]},
+ cats:{col:'cats',list:()=>D.cats,label:c=>c.name,f:[['name','Category name'],['order','Order','n']]},
+ tests:{col:'tests',list:()=>D.tests,label:t=>(t.name||'')+(t.brand?' — '+t.brand:''),f:[['name','Client name'],['brand','Business / brand'],['text','Written review','t'],['shot','Screenshot','img'],['project','Related project (optional)'],['service','Related service (optional)'],['order','Order','n']]},
+ services:{col:'services',list:()=>D.services,label:s=>s.title,f:[['title','Title'],['desc','Description','t'],['icon','Icon (a symbol or emoji)'],['order','Order','n']]},
+ faqs:{col:'faqs',list:()=>D.faqs,label:f=>f.q,f:[['q','Question'],['a','Answer','t'],['order','Order','n']]}};
+function adminUI(){
+ const tabs=[...Object.keys(F),'settings'];
+ let h=`<button class="x" data-x="am">×</button><h2>Dashboard</h2><div class="tabs">${tabs.map(t=>`<button class="chip ${tab===t?'on':''}" data-t="${t}">${t}</button>`).join('')}</div><div id="ab"></div>`;
+ $('#amb').innerHTML=h;$('#amb').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;cur=null;adminUI()});
+ const ab=$('#ab');
+ if(tab==='settings')return settings(ab);
+ const m=F[tab];
+ if(cur)return form(ab,m);
+ ab.innerHTML=`<p><button class="btn sm" id="new">+ ADD NEW</button> ${tab==='cats'&&!D.cats.length?'<button class="btn o sm" id="seed">ADD SUGGESTED CATEGORIES</button>':''}${(tab==='services'||tab==='faqs')&&!D.services.length&&tab==='services'?'<button class="btn o sm" id="seed">EDIT DEFAULT SERVICES</button>':''}${tab==='faqs'&&!D.faqs.length?'<button class="btn o sm" id="seed">EDIT DEFAULT FAQS</button>':''}</p>`+((m.list().length)?[...m.list()].sort(by).map(x=>`<div class="row"><span>${esc(m.label(x))}</span><button class="btn o sm" data-e="${x.id}">EDIT</button><button class="btn o sm" data-d="${x.id}">DELETE</button></div>`).join(''):'<div class="empty">Nothing here yet.</div>');
+ $('#new').onclick=()=>{cur={id:uid(),published:true,order:m.list().length};adminUI()};
+ const sd=$('#seed');if(sd)sd.onclick=async()=>{const src=tab==='cats'?DC.map((n,i)=>({id:'c'+i,name:n,order:i})):tab==='services'?DS:DF;for(const o of src)await db.collection(m.col).doc(o.id).set(o)};
+ ab.querySelectorAll('[data-e]').forEach(b=>b.onclick=()=>{cur={...m.list().find(x=>x.id===b.dataset.e)};adminUI()});
+ ab.querySelectorAll('[data-d]').forEach(b=>b.onclick=async()=>{if(confirm('Delete this item permanently?'))await db.collection(m.col).doc(b.dataset.d).delete()});
+}
+async function up(file){try{const r=await assets.upload(file);return r.id}catch(e){alert('Upload failed: '+(e.message||e.code));return null}}
+function form(ab,m){
+ ab.innerHTML=m.f.map(([k,l,t])=>{const v=cur[k];
+  if(t==='t')return`<label>${l}</label><textarea rows="3" data-k="${k}">${esc(v||'')}</textarea>`;
+  if(t==='n')return`<label>${l}</label><input type="number" data-k="${k}" value="${v??0}">`;
+  if(t==='b')return`<label><input type="checkbox" style="width:auto" data-k="${k}" ${v!==false&&(v||k==='published')?'checked':''}> ${l}</label><br>`;
+  if(t==='cat')return`<label>${l}</label><select data-k="${k}"><option value="">—</option>${D.cats.map(c=>`<option value="${c.id}" ${v===c.id?'selected':''}>${esc(c.name)}</option>`).join('')}</select>`;
+  if(t==='img')return`<label>${l}</label>${v?`<div class="thumbs"><img src="${blob(v)}" alt=""></div>`:''}<input type="file" accept=".jpg,.jpeg,.png,.webp" data-f="${k}">`;
+  if(t==='imgs')return`<label>${l}</label><div class="thumbs">${(v||[]).map((i,n)=>`<span><img src="${blob(i)}" alt=""><br><a href="#" data-r="${n}">remove</a></span>`).join('')}</div><input type="file" multiple accept=".jpg,.jpeg,.png,.webp" data-fs="${k}">`;
+  return`<label>${l}</label><input data-k="${k}" value="${esc(v||'')}">`}).join('')+`<p><button class="btn sm" id="sv">SAVE</button> <button class="btn o sm" id="cn">CANCEL</button> <span id="msg"></span></p>`;
+ ab.querySelectorAll('[data-k]').forEach(i=>i.onchange=()=>cur[i.dataset.k]=i.type==='checkbox'?i.checked:i.type==='number'?+i.value:i.value);
+ ab.querySelectorAll('[data-f]').forEach(i=>i.onchange=async()=>{const id=i.files[0]&&await up(i.files[0]);if(id){cur[i.dataset.f]=id;form(ab,m)}});
+ ab.querySelectorAll('[data-fs]').forEach(i=>i.onchange=async()=>{$('#msg').textContent='Uploading…';cur[i.dataset.fs]=cur[i.dataset.fs]||[];for(const f of i.files){const id=await up(f);if(id)cur[i.dataset.fs].push(id)}form(ab,m)});
+ ab.querySelectorAll('[data-r]').forEach(a=>a.onclick=e=>{e.preventDefault();cur.images.splice(+a.dataset.r,1);form(ab,m)});
+ $('#cn').onclick=()=>{cur=null;adminUI()};
+ $('#sv').onclick=async()=>{ab.querySelectorAll('[data-k]').forEach(i=>cur[i.dataset.k]=i.type==='checkbox'?i.checked:i.type==='number'?+i.value:i.value);try{await db.collection(m.col).doc(cur.id).set(cur);cur=null;adminUI()}catch(e){$('#msg').textContent='Could not save: '+(e.message||e.code)}};
+}
+function settings(ab){
+ const f=[['whatsapp','WhatsApp number, international format (e.g. 2348012345678)'],['email','Email'],['instagram','Instagram URL'],['linkedin','LinkedIn URL']],s=D.set;
+ ab.innerHTML=f.map(([k,l])=>`<label>${l}</label><input data-s="${k}" value="${esc(s[k]||'')}">`).join('')+`<label>Portrait</label>${s.portrait?`<div class="thumbs"><img src="${blob(s.portrait)}" alt=""></div>`:''}<input type="file" accept=".jpg,.jpeg,.png,.webp" id="pf"><p><button class="btn sm" id="ss">SAVE SETTINGS</button> <span id="msg"></span></p>`;
+ $('#pf').onchange=async e=>{const id=await up(e.target.files[0]);if(id){await db.collection('settings').doc('site').set({...D.set,portrait:id});setTimeout(adminUI,400)}};
+ $('#ss').onclick=async()=>{const o={...D.set};ab.querySelectorAll('[data-s]').forEach(i=>o[i.dataset.s]=i.value.trim());try{await db.collection('settings').doc('site').set(o);$('#msg').textContent='Saved ✓'}catch(e){$('#msg').textContent='Could not save'}};
+}
+$('#admbtn').onclick=()=>{$('#am').classList.add('on');adminUI()};
+
+/* ---------- DATA ---------- */
+render();
+(async()=>{try{
+ const u=await claude.use('user');admin=!!(u&&await u.canEdit());
+ db=await claude.use('db');assets=await claude.use('assets');
+ $('#admbtn').hidden=!(admin&&db&&assets);
+ if(!db)return;
+ const t=setTimeout(()=>{},10000);
+ const sub=(c,k)=>db.collection(c).onSnapshot(s=>{clearTimeout(t);D[k]=s.docs.map(d=>({id:d.id,...d.data()}));render();if($('#am').classList.contains('on')&&!cur)adminUI()},()=>{});
+ db.collection('settings').doc('site').onSnapshot(s=>{if(s.exists)D.set={whatsapp:'234XXXXXXXXXX',...s.data()};render()},()=>{});
+ sub('projects','projects');sub('cats','cats');sub('tests','tests');sub('services','services');sub('faqs','faqs');
+}catch(e){}})();
+</script></body></html>
